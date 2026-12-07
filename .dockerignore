@@ -1,0 +1,16 @@
+node_modules
+dist
+data
+.git
+.claude
+.playwright-mcp
+test-results
+docs
+tests
+scripts
+*.log
+*.md
+fly.toml
+render.yaml
+.dockerignore
+.gitignore

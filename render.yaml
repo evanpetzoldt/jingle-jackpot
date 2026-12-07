@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: jingle-jackpot
+    runtime: docker
+    plan: starter # persistent disks need a paid instance; free also works without the disk
+    healthCheckPath: /healthz
+    envVars:
+      - key: ADMIN_KEY
+        sync: false
+      - key: DATA_DIR
+        value: /data
+    disk:
+      name: data
+      mountPath: /data
+      sizeGB: 1
